@@ -36,9 +36,9 @@
     }
   ],
   "upkeep": {
-    "mode": "frozen",
-    "snapshot": "2026-12-05",
-    "reason": "OECD's SDMX API answers HTTP 500 to GitHub Actions runners (tested 2026-12-05), so a refresh job cannot run there. Re-run scripts/fetch.mjs and scripts/build.mjs from a normal network when OECD publishes new data (about once a year)."
+    "mode": "living",
+    "refresh": "quarterly",
+    "workflow": ".github/workflows/update.yml"
   },
   "resources": [
     {
