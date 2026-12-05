@@ -1,7 +1,7 @@
 {
   "name": "tax-revenue-by-country",
   "title": "Tax Revenue by Country",
-  "description": "Total tax revenue as a share of GDP for about 140 countries, split into income, social security, payroll, property and sales taxes. Rich countries collect about twice as much as African ones: 34% against 16% of GDP.",
+  "description": "Total tax revenue as a share of GDP for about 140 countries, split into income, social security, payroll, property and goods and services taxes. OECD countries collect about twice as much as African ones: 34% against 16% of GDP.",
   "status": "monitored",
   "keywords": [
     "tax revenue by country",
@@ -36,9 +36,9 @@
     }
   ],
   "upkeep": {
-    "mode": "living",
-    "refresh": "annual",
-    "workflow": ".github/workflows/update.yml"
+    "mode": "frozen",
+    "snapshot": "2026-12-05",
+    "reason": "OECD's SDMX API answers HTTP 500 to GitHub Actions runners (tested 2026-12-05), so a refresh job cannot run there. Re-run scripts/fetch.mjs and scripts/build.mjs from a normal network when OECD publishes new data (about once a year)."
   },
   "resources": [
     {
@@ -72,7 +72,7 @@
             "type": "number",
             "description": "Total tax revenue of the general government (central, state, local and social security funds), percent of GDP. OECD heading 'Total tax revenue'.",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
@@ -80,7 +80,7 @@
             "type": "number",
             "description": "Taxes on income, profits and capital gains of individuals and corporations, percent of GDP (OECD heading 1000).",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
@@ -88,15 +88,15 @@
             "type": "number",
             "description": "Social security contributions by employees, employers and the self-employed, percent of GDP (OECD heading 2000). Blank where OECD gives no value.",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
             "name": "payroll",
             "type": "number",
-            "description": "Taxes on payroll and workforce, percent of GDP (OECD heading 3000). 0 where OECD reports none.",
+            "description": "Taxes on payroll and workforce, percent of GDP (OECD heading 3000). 0 where OECD reports none or the value rounds to zero; a few small negative values (Bhutan 2016 -0.049).",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
@@ -104,7 +104,7 @@
             "type": "number",
             "description": "Taxes on property (immovable property, net wealth, inheritance, financial transactions), percent of GDP (OECD heading 4000).",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
@@ -112,7 +112,7 @@
             "type": "number",
             "description": "Taxes on goods and services (VAT, sales taxes, excises, customs and import duties), percent of GDP (OECD heading 5000).",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
@@ -161,7 +161,7 @@
             "type": "number",
             "description": "Total tax revenue of the general government (central, state, local and social security funds), percent of GDP. OECD heading 'Total tax revenue'.",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
@@ -169,7 +169,7 @@
             "type": "number",
             "description": "Taxes on income, profits and capital gains of individuals and corporations, percent of GDP (OECD heading 1000).",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
@@ -177,15 +177,15 @@
             "type": "number",
             "description": "Social security contributions by employees, employers and the self-employed, percent of GDP (OECD heading 2000). Blank where OECD gives no value.",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
             "name": "payroll",
             "type": "number",
-            "description": "Taxes on payroll and workforce, percent of GDP (OECD heading 3000). 0 where OECD reports none.",
+            "description": "Taxes on payroll and workforce, percent of GDP (OECD heading 3000). 0 where OECD reports none or the value rounds to zero; a few small negative values (Bhutan 2016 -0.049).",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
@@ -193,7 +193,7 @@
             "type": "number",
             "description": "Taxes on property (immovable property, net wealth, inheritance, financial transactions), percent of GDP (OECD heading 4000).",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
@@ -201,7 +201,7 @@
             "type": "number",
             "description": "Taxes on goods and services (VAT, sales taxes, excises, customs and import duties), percent of GDP (OECD heading 5000).",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
@@ -249,7 +249,7 @@
             "type": "number",
             "description": "Total tax revenue of the general government (central, state, local and social security funds), percent of GDP. OECD heading 'Total tax revenue'.",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
@@ -257,7 +257,7 @@
             "type": "number",
             "description": "Taxes on income, profits and capital gains of individuals and corporations, percent of GDP (OECD heading 1000).",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
@@ -265,15 +265,15 @@
             "type": "number",
             "description": "Social security contributions by employees, employers and the self-employed, percent of GDP (OECD heading 2000). Blank where OECD gives no value.",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
             "name": "payroll",
             "type": "number",
-            "description": "Taxes on payroll and workforce, percent of GDP (OECD heading 3000). 0 where OECD reports none.",
+            "description": "Taxes on payroll and workforce, percent of GDP (OECD heading 3000). 0 where OECD reports none or the value rounds to zero; a few small negative values (Bhutan 2016 -0.049).",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
@@ -281,7 +281,7 @@
             "type": "number",
             "description": "Taxes on property (immovable property, net wealth, inheritance, financial transactions), percent of GDP (OECD heading 4000).",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {
@@ -289,7 +289,7 @@
             "type": "number",
             "description": "Taxes on goods and services (VAT, sales taxes, excises, customs and import duties), percent of GDP (OECD heading 5000).",
             "constraints": {
-              "minimum": 0
+              "minimum": -1
             }
           },
           {

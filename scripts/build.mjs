@@ -60,7 +60,7 @@ for (const r of body) {
 for (const [key, c] of [...cells]) {
   if (FIELDS.every((f) => c[f] === 0)) { if (key !== "BFA|2025") fail(`all-zero row ${key}`); cells.delete(key); }
 }
-// Headings add up to the total. Hand-checked exceptions (differences up to 0.8 points, in OECD's data).
+// Headings add up to the total. Hand-checked exceptions (differences up to 1.6 points, in OECD's data).
 const SUM_EXCEPT = new Set(["NIC", "IRL", "F", "SO", "A9"]);
 const mismatches = new Map();
 for (const [key, c] of cells) {

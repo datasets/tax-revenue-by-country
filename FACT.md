@@ -10,4 +10,6 @@ Claims (README, datapackage description and two view descriptions), all from `ar
 - 56 countries have a 1990 total and 139 a 2024 total.
 - Africa goods and services share of total: 7.845 / 15.691 = 50%; OECD 10.38 / 33.731 = 31%.
 
+Codex gpt-6.1-sol check (2026-12-05) found: Nicaragua gap up to 1.546 in 2001, blank/zero wording, payroll minimum 0 vs negatives, Burkina placeholder as judgement, 'rich' vs OECD; all fixed.
+
 Recompute: `node scripts/build.mjs` then the Python snippet in the bead notes, or read the CSVs directly.

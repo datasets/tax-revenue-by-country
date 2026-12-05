@@ -22,4 +22,4 @@ OECD Terms & Conditions, section 3 "Data": quoted in full in the README. It perm
 
 ## GitHub runner test
 
-See the README "Upkeep" and the bead notes: the refresh workflow was run once on a GitHub runner; the result is recorded there.
+On 2026-12-05 the key above was requested from a GitHub Actions runner (workflow run https://github.com/datasets/tax-revenue-by-country/actions/runs/47519940355, `node scripts/fetch.mjs`, five attempts over ten minutes): OECD answered HTTP 500 every time, while the same request returned 200 from a normal network minutes earlier. The dataset is therefore frozen (no refresh workflow).
