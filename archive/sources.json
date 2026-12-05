@@ -12,8 +12,8 @@
     {
       "name": "gr-structure.xml",
       "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.CTP.TPS/DSD_REV_COMP_GLOBAL@DF_RSGLOBAL/latest?references=all",
-      "bytes": 3872970,
-      "sha256": "19f634ddf01312b65581cda432442530bb515a802b90deb439d3ebf361fb659e"
+      "bytes": 3872971,
+      "sha256": "2152a7d3fd615a87fd01501f9aece9eb616aab4f93b08ce0236cf222fac8b80e"
     }
   ]
 }

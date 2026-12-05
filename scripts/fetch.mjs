@@ -9,6 +9,7 @@
 // all "Total"), UNIT_MEASURE=PT_B1GQ (percentage of GDP), FREQ=A.
 // Writes archive/gr-comparative.csv, archive/gr-structure.xml and archive/sources.json.
 // Every request carries an identified User-Agent with a project contact; no personal details.
+import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -21,15 +22,20 @@ const FLOW = "OECD.CTP.TPS,DSD_REV_COMP_GLOBAL@DF_RSGLOBAL";
 const KEY = ".TAX_REV.S13._T+T_1000+T_2000+T_3000+T_4000+T_5000+T_6000..PT_B1GQ.A";
 const sha = (b) => createHash("sha256").update(b).digest("hex");
 
-async function get(url) {
+// curl, not Node's fetch: OECD answers Node's HTTP/1.1 client with HTTP 500 on the larger files and to
+// GitHub Actions runners (the same URL returns 200 to curl). It also rate-limits with 429 or 500, so
+// space requests 15 s apart and retry with back-off. Pattern: datasets/plastic-waste-by-country.
+const pause = (ms) => new Promise((r) => setTimeout(r, ms));
+async function get(url, accept) {
+  await pause(15000);
+  const args = ["-sS", "--fail", "--compressed", "-L", "-A", UA];
+  if (accept) args.push("-H", `Accept: ${accept}`);
   for (let attempt = 1; ; attempt++) {
     try {
-      const res = await fetch(url, { headers: { "User-Agent": UA } });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return Buffer.from(await res.arrayBuffer());
+      return execFileSync("curl", [...args, url], { maxBuffer: 256 * 1024 * 1024 });
     } catch (e) {
-      if (attempt >= 5) throw new Error(`${url}: ${e.message}`);
-      await new Promise((r) => setTimeout(r, 60000 * attempt)); // OECD answers 429 after a few requests a minute
+      if (attempt >= 8) throw new Error(`${url}: ${String(e.stderr ?? e.message).trim()}`);
+      await pause(30000 * attempt);
     }
   }
 }
