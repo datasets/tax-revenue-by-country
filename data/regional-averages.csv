@@ -1,0 +1,89 @@
+group,year,total_tax,income_profits,social_security,payroll,property,goods_services,other
+Africa average,2013,14.439,5.79,1.116,0.108,0.301,7.335,0.101
+Africa average,2014,14.697,5.795,1.157,0.11,0.305,7.539,0.104
+Africa average,2015,14.675,5.566,1.169,0.111,0.324,7.709,0.115
+Africa average,2016,14.453,5.365,1.241,0.111,0.306,7.666,0.099
+Africa average,2017,14.457,5.339,1.244,0.11,0.287,7.709,0.1
+Africa average,2018,14.553,5.458,1.276,0.1,0.29,7.65,0.113
+Africa average,2019,14.923,5.735,1.311,0.104,0.285,7.714,0.116
+Africa average,2020,14.719,5.763,1.418,0.099,0.281,7.402,0.122
+Africa average,2021,14.973,5.744,1.373,0.103,0.283,7.697,0.122
+Africa average,2022,15.382,6.122,1.379,0.108,0.261,7.749,0.104
+Africa average,2023,15.691,6.329,1.367,0.111,0.264,7.845,0.114
+Africa average,2024,15.815,6.274,1.355,0.11,0.282,8.011,0.119
+Asia and the Pacific average,2019,19.309,7.447,1.837,0.07,0.605,9.502,0.186
+Asia and the Pacific average,2020,18.272,7.215,1.887,0.063,0.629,8.679,0.148
+Asia and the Pacific average,2021,18.387,7.111,1.916,0.062,0.642,8.84,0.17
+Asia and the Pacific average,2022,19.162,7.591,1.956,0.071,0.574,9.168,0.162
+Asia and the Pacific average,2023,19.349,7.233,2.004,0.079,0.565,9.651,0.184
+Asia and the Pacific average,2024,19.691,7.552,2.046,0.083,0.582,9.616,0.188
+Latin America and the Caribbean average,1990,14.525,3.25,2.193,0.135,0.981,7.635,0.43
+Latin America and the Caribbean average,1991,14.207,3.174,2.206,0.099,0.856,7.651,0.38
+Latin America and the Caribbean average,1992,15.012,3.308,2.31,0.099,0.806,8.389,0.36
+Latin America and the Caribbean average,1993,15.254,3.328,2.395,0.103,0.802,8.561,0.324
+Latin America and the Caribbean average,1994,15.542,3.405,2.496,0.142,0.844,8.623,0.304
+Latin America and the Caribbean average,1995,15.767,3.617,2.508,0.135,0.775,8.742,0.27
+Latin America and the Caribbean average,1996,15.811,3.661,2.469,0.15,0.686,8.773,0.247
+Latin America and the Caribbean average,1997,16.131,3.55,2.489,0.159,0.654,9.169,0.279
+Latin America and the Caribbean average,1998,16.146,3.462,2.493,0.162,0.646,9.316,0.226
+Latin America and the Caribbean average,1999,16.418,3.674,2.563,0.185,0.671,9.247,0.239
+Latin America and the Caribbean average,2000,16.831,3.93,2.693,0.18,0.672,9.314,0.203
+Latin America and the Caribbean average,2001,17.141,4.098,2.749,0.174,0.768,9.298,0.213
+Latin America and the Caribbean average,2002,17.192,4.042,2.748,0.162,0.818,9.381,0.204
+Latin America and the Caribbean average,2003,17.526,4.275,2.601,0.165,0.838,9.483,0.209
+Latin America and the Caribbean average,2004,18.005,4.412,2.65,0.165,0.896,9.701,0.287
+Latin America and the Caribbean average,2005,18.552,4.903,2.667,0.158,1.007,9.666,0.257
+Latin America and the Caribbean average,2006,19.083,5.379,2.715,0.167,0.996,9.662,0.274
+Latin America and the Caribbean average,2007,19.665,5.5,2.718,0.177,0.998,10.022,0.251
+Latin America and the Caribbean average,2008,19.802,5.68,2.798,0.176,0.98,9.928,0.24
+Latin America and the Caribbean average,2009,19.264,5.414,3.04,0.18,0.835,9.522,0.273
+Latin America and the Caribbean average,2010,19.701,5.363,3.185,0.187,0.824,9.88,0.262
+Latin America and the Caribbean average,2011,20.067,5.556,3.242,0.192,0.881,9.957,0.239
+Latin America and the Caribbean average,2012,20.229,5.719,3.387,0.184,0.835,10.003,0.23
+Latin America and the Caribbean average,2013,20.343,5.72,3.486,0.181,0.856,9.985,0.249
+Latin America and the Caribbean average,2014,20.273,5.584,3.472,0.176,0.839,10.166,0.292
+Latin America and the Caribbean average,2015,20.803,5.575,3.631,0.178,0.865,10.543,0.28
+Latin America and the Caribbean average,2016,20.665,5.38,3.623,0.178,0.851,10.559,0.343
+Latin America and the Caribbean average,2017,20.647,5.326,3.7,0.179,0.853,10.586,0.277
+Latin America and the Caribbean average,2018,21.079,5.651,3.681,0.181,0.844,10.733,0.261
+Latin America and the Caribbean average,2019,21.24,5.711,3.724,0.184,0.882,10.739,0.277
+Latin America and the Caribbean average,2020,20.578,5.591,3.832,0.184,0.836,10.151,0.266
+Latin America and the Caribbean average,2021,21.104,5.889,3.696,0.219,0.887,10.364,0.312
+Latin America and the Caribbean average,2022,21.444,6.455,3.538,0.217,0.861,10.211,0.415
+Latin America and the Caribbean average,2023,21.539,6.419,3.496,0.221,0.847,10.322,0.358
+Latin America and the Caribbean average,2024,21.725,6.222,3.493,0.218,0.817,10.707,0.393
+OECD average,1990,30.801,11.464,7.088,0.367,1.664,9.859,0.358
+OECD average,1991,31.232,11.17,7.659,0.506,1.587,9.935,0.375
+OECD average,1992,31.539,11.073,7.9,0.368,1.631,10.212,0.354
+OECD average,1993,31.919,11.12,8.229,0.337,1.652,10.3,0.28
+OECD average,1994,31.95,11.101,8.15,0.343,1.675,10.451,0.23
+OECD average,1995,32.111,10.753,8.508,0.326,1.546,10.757,0.221
+OECD average,1996,32.32,10.792,8.535,0.341,1.583,10.828,0.232
+OECD average,1997,32.578,10.991,8.497,0.39,1.615,10.833,0.253
+OECD average,1998,32.731,11.161,8.398,0.396,1.632,10.875,0.268
+OECD average,1999,32.974,11.151,8.443,0.432,1.7,10.977,0.27
+OECD average,2000,32.921,11.428,8.38,0.388,1.699,10.804,0.222
+OECD average,2001,32.455,11.127,8.444,0.392,1.654,10.6,0.239
+OECD average,2002,32.28,10.825,8.485,0.374,1.662,10.705,0.23
+OECD average,2003,32.166,10.696,8.463,0.383,1.681,10.743,0.201
+OECD average,2004,32.166,10.825,8.343,0.379,1.677,10.743,0.2
+OECD average,2005,32.637,11.235,8.287,0.38,1.726,10.808,0.202
+OECD average,2006,32.766,11.494,8.216,0.375,1.769,10.699,0.213
+OECD average,2007,32.859,11.652,8.217,0.373,1.751,10.657,0.208
+OECD average,2008,32.245,11.298,8.341,0.394,1.648,10.369,0.194
+OECD average,2009,31.485,10.327,8.654,0.387,1.636,10.273,0.207
+OECD average,2010,31.522,10.193,8.588,0.372,1.64,10.557,0.173
+OECD average,2011,31.897,10.365,8.615,0.406,1.676,10.657,0.177
+OECD average,2012,32.362,10.595,8.723,0.421,1.703,10.739,0.181
+OECD average,2013,32.644,10.707,8.791,0.433,1.767,10.765,0.181
+OECD average,2014,32.858,10.816,8.768,0.429,1.802,10.827,0.216
+OECD average,2015,32.922,10.862,8.772,0.429,1.827,10.842,0.19
+OECD average,2016,33.558,10.905,8.883,0.429,2.235,10.948,0.158
+OECD average,2017,33.316,11.113,8.837,0.444,1.866,10.909,0.147
+OECD average,2018,33.42,11.242,8.914,0.447,1.807,10.858,0.152
+OECD average,2019,33.35,11.253,8.888,0.465,1.806,10.781,0.157
+OECD average,2020,33.464,11.254,9.136,0.465,1.849,10.61,0.15
+OECD average,2021,34.022,11.885,8.944,0.468,1.887,10.708,0.131
+OECD average,2022,33.964,12.284,8.697,0.458,1.777,10.58,0.168
+OECD average,2023,33.731,12.214,8.829,0.465,1.685,10.38,0.158
+OECD average,2024,34.063,,,,,,
