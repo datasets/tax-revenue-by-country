@@ -456,19 +456,6 @@
               "lte": 12
             },
             "tip": false
-          },
-          {
-            "type": "text",
-            "x": "total_tax",
-            "y": "country",
-            "text": "total_tax",
-            "filter": {
-              "field": "total_tax",
-              "lte": 12
-            },
-            "textAnchor": "start",
-            "dx": 4,
-            "format": ".0f"
           }
         ]
       }
