@@ -1,7 +1,7 @@
 {
   "name": "tax-revenue-by-country",
   "title": "Tax Revenue by Country",
-  "description": "Total tax revenue as a share of GDP for about 140 countries, split into income, social security, payroll, property and goods and services taxes. OECD countries collect about twice as much as African ones: 34% against 16% of GDP.",
+  "description": "Denmark's government collects 45% of GDP in tax; Somalia's collects 3%. Total tax revenue and its main parts (income, social security, property and sales taxes) as a share of GDP for 143 countries since 1990.",
   "status": "monitored",
   "keywords": [
     "tax revenue by country",
@@ -311,7 +311,7 @@
   "views": [
     {
       "name": "tax-to-gdp-since-1990",
-      "title": "Tax revenue as a share of GDP since 1990",
+      "title": "OECD countries collect about twice as much tax as African ones",
       "description": "Total tax revenue of the general government as a percentage of GDP, as OECD averages it. The OECD average rose from 31% in 1990 to 34% in 2024. Latin America and the Caribbean climbed from 15% to 22%; Africa, published from 2013, is at 16%.",
       "resourceName": "regional-averages",
       "specType": "plot",
@@ -426,13 +426,13 @@
     },
     {
       "name": "lowest-tax-countries",
-      "title": "Countries that collect the least tax",
-      "description": "Countries whose tax revenue is 12% of GDP or less in their latest year (2024 or 2025). Somalia is lowest at 3%, then Angola, Bangladesh and Equatorial Guinea at 6 to 7%. Denmark, the highest, collects 45%.",
+      "title": "Somalia collects just 3% of GDP in tax, the least of any country",
+      "description": "Countries whose tax revenue is 12% of GDP or less in their latest year (2024 or 2025). Denmark, the highest, collects 45%.",
       "resourceName": "latest",
       "specType": "plot",
       "spec": {
         "height": 420,
-        "marginLeft": 170,
+        "marginLeft": 230,
         "x": {
           "tickFormat": "d",
           "domain": [
@@ -454,7 +454,21 @@
             "filter": {
               "field": "total_tax",
               "lte": 12
-            }
+            },
+            "tip": false
+          },
+          {
+            "type": "text",
+            "x": "total_tax",
+            "y": "country",
+            "text": "total_tax",
+            "filter": {
+              "field": "total_tax",
+              "lte": 12
+            },
+            "textAnchor": "start",
+            "dx": 4,
+            "format": ".0f"
           }
         ]
       }

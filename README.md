@@ -1,4 +1,4 @@
-OECD countries collect about twice as much tax as African ones: the OECD average was 34% of GDP in 2024, Africa's average 16%. This dataset has total tax revenue and its main parts, as a percentage of GDP, for 143 countries from 1990 to 2025.
+Denmark's government collects 45% of GDP in tax; Somalia's collects 3%. Total tax revenue and its main parts (income, social security, property and sales taxes) as a share of GDP for 143 countries since 1990. OECD countries collect about twice as much as African ones: 34% of GDP in 2024 against 16%.
 
 ## What stands out
 
