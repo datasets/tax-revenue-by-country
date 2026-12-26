@@ -38,11 +38,15 @@ const HEAD = { _T: "total_tax", T_1000: "income_profits", T_2000: "social_securi
 const FIELDS = Object.values(HEAD);
 const AGG = { OECD_REP: "OECD average", F: "Africa average", SO: "Asia and the Pacific average", A9: "Latin America and the Caribbean average" };
 
+// OECD's averages of its federal and its unitary members: added by OECD in December 2026, not used here.
+const SKIP = new Set(["FEDOECD", "UNIOECD"]);
+
 const names = new Map(), cells = new Map();
 for (const r of body) {
   if (r.length < header.length) continue;
   for (const [k, v] of Object.entries(expect)) if (r[C[k]] !== v) fail(`${k}=${r[C[k]]}, expected ${v}`);
   const area = r[C.REF_AREA], year = r[C.TIME_PERIOD], f = HEAD[r[C.STANDARD_REVENUE]];
+  if (SKIP.has(area)) continue;
   if (!f) fail(`unexpected heading ${r[C.STANDARD_REVENUE]}`);
   if (area in AGG ? false : !/^[A-Z]{3}$/.test(area)) fail(`unexpected area ${area}`);
   if (!/^(19|20)\d\d$/.test(year)) fail(`bad year ${year}`);

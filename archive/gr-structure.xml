@@ -2,9 +2,9 @@
 <!--NSI Web Service v10.11.8.0-->
 <message:Structure xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:structure="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
   <message:Header>
-    <message:ID>IDREF11562</message:ID>
+    <message:ID>IDREF15657</message:ID>
     <message:Test>false</message:Test>
-    <message:Prepared>2026-12-05T16:00:07.626256+01:00</message:Prepared>
+    <message:Prepared>2026-12-26T21:53:17.6270105+01:00</message:Prepared>
     <message:Sender id="Unknown" />
     <message:Receiver id="Unknown" />
   </message:Header>
@@ -73834,14 +73834,14 @@ Change Parties</common:Name>
       </structure:DataStructure>
     </structure:DataStructures>
     <structure:Constraints>
-      <structure:ContentConstraint id="CR_A_DSD_REV_COMP_GLOBAL@DF_RSGLOBAL" agencyID="OECD.CTP.TPS" version="2.1" validFrom="2026-11-24T13:34:36Z" isExternalReference="false" isFinal="false" type="Actual">
+      <structure:ContentConstraint id="CR_A_DSD_REV_COMP_GLOBAL@DF_RSGLOBAL" agencyID="OECD.CTP.TPS" version="2.1" validFrom="2026-12-18T16:10:21Z" isExternalReference="false" isFinal="false" type="Actual">
         <common:Annotations>
           <common:Annotation>
             <common:AnnotationTitle>A</common:AnnotationTitle>
             <common:AnnotationType>ReleaseVersion</common:AnnotationType>
           </common:Annotation>
           <common:Annotation id="obs_count">
-            <common:AnnotationTitle>2826655</common:AnnotationTitle>
+            <common:AnnotationTitle>2622387</common:AnnotationTitle>
             <common:AnnotationType>sdmx_metrics</common:AnnotationType>
           </common:Annotation>
         </common:Annotations>
@@ -73853,153 +73853,155 @@ Change Parties</common:Name>
         </structure:ConstraintAttachment>
         <structure:CubeRegion include="true">
           <common:KeyValue id="REF_AREA">
+            <common:Value>THA</common:Value>
+            <common:Value>BLZ</common:Value>
+            <common:Value>FJI</common:Value>
+            <common:Value>CPV</common:Value>
+            <common:Value>NGA</common:Value>
+            <common:Value>KGZ</common:Value>
             <common:Value>ISR</common:Value>
+            <common:Value>MOZ</common:Value>
             <common:Value>ESP</common:Value>
             <common:Value>BRB</common:Value>
-            <common:Value>BLZ</common:Value>
-            <common:Value>CPV</common:Value>
-            <common:Value>FJI</common:Value>
-            <common:Value>KGZ</common:Value>
-            <common:Value>MOZ</common:Value>
-            <common:Value>NGA</common:Value>
-            <common:Value>THA</common:Value>
-            <common:Value>URY</common:Value>
-            <common:Value>ITA</common:Value>
-            <common:Value>TUR</common:Value>
-            <common:Value>MDA</common:Value>
-            <common:Value>NER</common:Value>
-            <common:Value>PAK</common:Value>
-            <common:Value>SGP</common:Value>
             <common:Value>TGO</common:Value>
+            <common:Value>MDA</common:Value>
+            <common:Value>PAK</common:Value>
+            <common:Value>URY</common:Value>
+            <common:Value>SGP</common:Value>
+            <common:Value>NER</common:Value>
+            <common:Value>TUR</common:Value>
+            <common:Value>ITA</common:Value>
             <common:Value>BRA</common:Value>
-            <common:Value>DEU</common:Value>
-            <common:Value>USA</common:Value>
             <common:Value>COK</common:Value>
             <common:Value>GIN</common:Value>
-            <common:Value>MLI</common:Value>
-            <common:Value>MLT</common:Value>
-            <common:Value>BHS</common:Value>
             <common:Value>SOM</common:Value>
-            <common:Value>HUN</common:Value>
+            <common:Value>MLI</common:Value>
+            <common:Value>DEU</common:Value>
+            <common:Value>BHS</common:Value>
+            <common:Value>MLT</common:Value>
+            <common:Value>USA</common:Value>
             <common:Value>SVN</common:Value>
-            <common:Value>BGR</common:Value>
             <common:Value>SEN</common:Value>
             <common:Value>HND</common:Value>
-            <common:Value>NIC</common:Value>
-            <common:Value>JAM</common:Value>
             <common:Value>DOM</common:Value>
+            <common:Value>JAM</common:Value>
+            <common:Value>NIC</common:Value>
+            <common:Value>BGR</common:Value>
+            <common:Value>HUN</common:Value>
             <common:Value>SUR</common:Value>
-            <common:Value>CUB</common:Value>
-            <common:Value>LUX</common:Value>
-            <common:Value>SLV</common:Value>
-            <common:Value>MWI</common:Value>
-            <common:Value>LCA</common:Value>
-            <common:Value>LKA</common:Value>
-            <common:Value>A9</common:Value>
+            <common:Value>UNIOECD</common:Value>
+            <common:Value>PAN</common:Value>
             <common:Value>ROU</common:Value>
             <common:Value>BWA</common:Value>
-            <common:Value>PAN</common:Value>
-            <common:Value>AUS</common:Value>
-            <common:Value>FIN</common:Value>
-            <common:Value>NLD</common:Value>
-            <common:Value>SVK</common:Value>
-            <common:Value>GEO</common:Value>
+            <common:Value>SLV</common:Value>
+            <common:Value>LKA</common:Value>
+            <common:Value>LUX</common:Value>
+            <common:Value>CUB</common:Value>
+            <common:Value>LCA</common:Value>
+            <common:Value>MWI</common:Value>
+            <common:Value>A9</common:Value>
             <common:Value>IDN</common:Value>
-            <common:Value>NAM</common:Value>
+            <common:Value>AUS</common:Value>
+            <common:Value>SVK</common:Value>
+            <common:Value>NLD</common:Value>
+            <common:Value>GEO</common:Value>
             <common:Value>PRY</common:Value>
-            <common:Value>BEL</common:Value>
-            <common:Value>CAN</common:Value>
+            <common:Value>FIN</common:Value>
+            <common:Value>NAM</common:Value>
             <common:Value>LTU</common:Value>
+            <common:Value>CAN</common:Value>
             <common:Value>PRT</common:Value>
-            <common:Value>TCD</common:Value>
-            <common:Value>GMB</common:Value>
             <common:Value>MDV</common:Value>
-            <common:Value>TKL</common:Value>
-            <common:Value>SO</common:Value>
             <common:Value>LIE</common:Value>
-            <common:Value>CHL</common:Value>
+            <common:Value>TKL</common:Value>
+            <common:Value>BEL</common:Value>
+            <common:Value>TCD</common:Value>
+            <common:Value>SO</common:Value>
+            <common:Value>GMB</common:Value>
             <common:Value>GBR</common:Value>
-            <common:Value>BTN</common:Value>
             <common:Value>COD</common:Value>
             <common:Value>TLS</common:Value>
+            <common:Value>CHL</common:Value>
             <common:Value>TUN</common:Value>
+            <common:Value>BTN</common:Value>
             <common:Value>DNK</common:Value>
-            <common:Value>SWE</common:Value>
-            <common:Value>OECD_REP</common:Value>
+            <common:Value>MRT</common:Value>
+            <common:Value>SLE</common:Value>
             <common:Value>ATG</common:Value>
             <common:Value>LAO</common:Value>
             <common:Value>MYS</common:Value>
-            <common:Value>MRT</common:Value>
+            <common:Value>OECD_REP</common:Value>
             <common:Value>MUS</common:Value>
-            <common:Value>SLE</common:Value>
-            <common:Value>ISL</common:Value>
-            <common:Value>BFA</common:Value>
-            <common:Value>CIV</common:Value>
-            <common:Value>HKG</common:Value>
-            <common:Value>LSO</common:Value>
-            <common:Value>NIU</common:Value>
-            <common:Value>VNM</common:Value>
+            <common:Value>SWE</common:Value>
             <common:Value>ECU</common:Value>
+            <common:Value>ISL</common:Value>
+            <common:Value>HKG</common:Value>
+            <common:Value>BFA</common:Value>
+            <common:Value>VNM</common:Value>
+            <common:Value>NIU</common:Value>
             <common:Value>GUY</common:Value>
-            <common:Value>FRA</common:Value>
-            <common:Value>LVA</common:Value>
-            <common:Value>POL</common:Value>
-            <common:Value>COG</common:Value>
-            <common:Value>GAB</common:Value>
-            <common:Value>GTM</common:Value>
-            <common:Value>KAZ</common:Value>
+            <common:Value>CIV</common:Value>
+            <common:Value>LSO</common:Value>
+            <common:Value>FEDOECD</common:Value>
             <common:Value>PER</common:Value>
+            <common:Value>KAZ</common:Value>
+            <common:Value>FRA</common:Value>
             <common:Value>F</common:Value>
-            <common:Value>TON</common:Value>
+            <common:Value>GTM</common:Value>
+            <common:Value>LVA</common:Value>
+            <common:Value>GAB</common:Value>
             <common:Value>KEN</common:Value>
-            <common:Value>AUT</common:Value>
-            <common:Value>NZL</common:Value>
-            <common:Value>ARM</common:Value>
+            <common:Value>COG</common:Value>
+            <common:Value>POL</common:Value>
+            <common:Value>TON</common:Value>
             <common:Value>AZE</common:Value>
-            <common:Value>CMR</common:Value>
-            <common:Value>NRU</common:Value>
+            <common:Value>NZL</common:Value>
+            <common:Value>AUT</common:Value>
             <common:Value>PNG</common:Value>
             <common:Value>UKR</common:Value>
-            <common:Value>VEN</common:Value>
+            <common:Value>ARM</common:Value>
+            <common:Value>CMR</common:Value>
+            <common:Value>NRU</common:Value>
             <common:Value>MHL</common:Value>
-            <common:Value>CZE</common:Value>
-            <common:Value>IRL</common:Value>
+            <common:Value>VEN</common:Value>
+            <common:Value>MAR</common:Value>
             <common:Value>MEX</common:Value>
             <common:Value>CHE</common:Value>
-            <common:Value>ARG</common:Value>
-            <common:Value>EGY</common:Value>
-            <common:Value>GNQ</common:Value>
-            <common:Value>MAR</common:Value>
-            <common:Value>SYC</common:Value>
             <common:Value>VUT</common:Value>
+            <common:Value>CZE</common:Value>
+            <common:Value>EGY</common:Value>
+            <common:Value>SYC</common:Value>
+            <common:Value>GNQ</common:Value>
+            <common:Value>ARG</common:Value>
+            <common:Value>IRL</common:Value>
             <common:Value>GRD</common:Value>
-            <common:Value>COL</common:Value>
-            <common:Value>KOR</common:Value>
-            <common:Value>NOR</common:Value>
-            <common:Value>BGD</common:Value>
-            <common:Value>BOL</common:Value>
-            <common:Value>SWZ</common:Value>
-            <common:Value>MDG</common:Value>
             <common:Value>WSM</common:Value>
-            <common:Value>UGA</common:Value>
-            <common:Value>KHM</common:Value>
+            <common:Value>MDG</common:Value>
             <common:Value>CHN</common:Value>
+            <common:Value>BGD</common:Value>
+            <common:Value>UGA</common:Value>
+            <common:Value>NOR</common:Value>
+            <common:Value>KOR</common:Value>
+            <common:Value>BOL</common:Value>
+            <common:Value>COL</common:Value>
+            <common:Value>KHM</common:Value>
+            <common:Value>SWZ</common:Value>
             <common:Value>GRC</common:Value>
-            <common:Value>LBR</common:Value>
-            <common:Value>MNG</common:Value>
-            <common:Value>SLB</common:Value>
             <common:Value>TTO</common:Value>
+            <common:Value>SLB</common:Value>
             <common:Value>PHL</common:Value>
+            <common:Value>MNG</common:Value>
+            <common:Value>LBR</common:Value>
             <common:Value>AGO</common:Value>
-            <common:Value>CRI</common:Value>
-            <common:Value>EST</common:Value>
-            <common:Value>JPN</common:Value>
             <common:Value>HRV</common:Value>
+            <common:Value>KIR</common:Value>
+            <common:Value>ZMB</common:Value>
+            <common:Value>CRI</common:Value>
             <common:Value>GHA</common:Value>
             <common:Value>RWA</common:Value>
+            <common:Value>JPN</common:Value>
+            <common:Value>EST</common:Value>
             <common:Value>ZAF</common:Value>
-            <common:Value>ZMB</common:Value>
-            <common:Value>KIR</common:Value>
           </common:KeyValue>
           <common:KeyValue id="MEASURE">
             <common:Value>TAX_REV</common:Value>
@@ -74052,14 +74054,15 @@ Change Parties</common:Name>
             <common:Value>T_6000</common:Value>
             <common:Value>T_5122</common:Value>
             <common:Value>T_2210</common:Value>
+            <common:Value>T_AE</common:Value>
             <common:Value>T_5200</common:Value>
             <common:Value>T_4200</common:Value>
             <common:Value>T_2100</common:Value>
             <common:Value>T_2410</common:Value>
             <common:Value>T_5110</common:Value>
             <common:Value>_T</common:Value>
-            <common:Value>T_5123</common:Value>
             <common:Value>T_5126</common:Value>
+            <common:Value>T_5123</common:Value>
             <common:Value>T_5300</common:Value>
             <common:Value>T_4110</common:Value>
             <common:Value>T_4000</common:Value>
@@ -74072,6 +74075,7 @@ Change Parties</common:Name>
             <common:Value>T_2400</common:Value>
             <common:Value>T_1120</common:Value>
             <common:Value>T_4120</common:Value>
+            <common:Value>T_SRF</common:Value>
             <common:Value>T_XSSC</common:Value>
             <common:Value>T_5130</common:Value>
             <common:Value>T_2120</common:Value>
@@ -74096,7 +74100,7 @@ Change Parties</common:Name>
           </common:KeyValue>
           <common:KeyValue id="TIME_PERIOD">
             <common:TimeRange>
-              <common:StartPeriod isInclusive="true">1990-01-01T00:00:00</common:StartPeriod>
+              <common:StartPeriod isInclusive="true">1955-01-01T00:00:00</common:StartPeriod>
               <common:EndPeriod isInclusive="true">2025-12-31T00:00:00</common:EndPeriod>
             </common:TimeRange>
           </common:KeyValue>

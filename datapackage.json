@@ -1,7 +1,7 @@
 {
   "name": "tax-revenue-by-country",
   "title": "Tax Revenue by Country",
-  "description": "Denmark's government collects 45% of GDP in tax; Somalia's collects 3%. Total tax revenue and its main parts (income, social security, property and sales taxes) as a share of GDP for 143 countries since 1990.",
+  "description": "France's government collects 44% of GDP in tax; Somalia's collects 3%. Total tax revenue and its main parts (income, social security, property and sales taxes) as a share of GDP for 143 countries, from 1965 for 24 of them and from 1990 or later for most.",
   "status": "monitored",
   "keywords": [
     "tax revenue by country",
@@ -24,11 +24,7 @@
   "sources": [
     {
       "title": "OECD, Global Revenue Statistics Database: Comparative tax revenues (OECD Data Explorer dataflow OECD.CTP.TPS:DSD_REV_COMP_GLOBAL@DF_RSGLOBAL, version 2.1)",
-      "path": "https://sdmx.oecd.org/public/rest/dataflow/OECD.CTP.TPS/DSD_REV_COMP_GLOBAL@DF_RSGLOBAL/latest"
-    },
-    {
-      "title": "OECD Data Explorer SDMX API (how the data were retrieved)",
-      "path": "https://sdmx.oecd.org/public/rest/"
+      "path": "https://data-explorer.oecd.org/"
     },
     {
       "title": "OECD, Tax revenue statistics (Global Revenue Statistics Database and the Revenue Statistics publications)",
@@ -65,7 +61,7 @@
           {
             "name": "year",
             "type": "integer",
-            "description": "Calendar year (or fiscal year as the country reports it to OECD), 1990 to 2025."
+            "description": "Calendar year (or fiscal year as the country reports it to OECD), 1965 to 2025."
           },
           {
             "name": "total_tax",
@@ -154,7 +150,7 @@
           {
             "name": "year",
             "type": "integer",
-            "description": "Latest year with a total for the country (2023 to 2025; Venezuela 2013)."
+            "description": "Latest year with a total for the country (2024 or 2025; Venezuela 2013)."
           },
           {
             "name": "total_tax",
@@ -242,7 +238,7 @@
           {
             "name": "year",
             "type": "integer",
-            "description": "Calendar year (or fiscal year as the country reports it to OECD), 1990 to 2025."
+            "description": "Calendar year (or fiscal year as the country reports it to OECD), 1965 to 2025."
           },
           {
             "name": "total_tax",
@@ -312,7 +308,7 @@
     {
       "name": "tax-to-gdp-since-1990",
       "title": "OECD countries collect about twice as much tax as African ones",
-      "description": "Total tax revenue of the general government as a percentage of GDP, as OECD averages it. The OECD average rose from 31% in 1990 to 34% in 2024. Latin America and the Caribbean climbed from 15% to 22%; Africa, published from 2013, is at 16%.",
+      "description": "Total tax revenue of the general government as a percentage of GDP, as OECD averages it. The OECD average rose from 25% in 1965 to 34% in 2025. Latin America and the Caribbean climbed from 15% in 1990 to 22% in 2024; Africa, published from 2013, is at 16%.",
       "resourceName": "regional-averages",
       "specType": "plot",
       "spec": {
@@ -380,8 +376,8 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2024,
-                "total_tax": 34.063,
+                "year": 2025,
+                "total_tax": 34.174,
                 "label": "OECD average: 34%"
               }
             ],
@@ -427,7 +423,7 @@
     {
       "name": "lowest-tax-countries",
       "title": "Somalia collects just 3% of GDP in tax, the least of any country",
-      "description": "Countries whose tax revenue is 12% of GDP or less in their latest year (2024 or 2025). Denmark, the highest, collects 45%.",
+      "description": "Countries whose tax revenue is 12% of GDP or less in their latest year (2024 or 2025). France, the highest, collects 44%.",
       "resourceName": "latest",
       "specType": "plot",
       "spec": {

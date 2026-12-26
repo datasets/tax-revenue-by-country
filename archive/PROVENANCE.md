@@ -1,12 +1,12 @@
 # Provenance
 
-Retrieved 2026-12-05 by `scripts/fetch.mjs` from the OECD Data Explorer SDMX API (https://sdmx.oecd.org/public/rest/). No key is needed. Every request sends `User-Agent: datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)`; no personal details. The producer is the OECD itself (Centre for Tax Policy and Administration; Global Revenue Statistics Database); no republisher is used.
+Retrieved 2026-12-26 (first on 2026-12-05) by `scripts/fetch.mjs` from the OECD Data Explorer SDMX API (https://sdmx.oecd.org/public/rest/). No key is needed. Every request sends `User-Agent: datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)`; no personal details. The producer is the OECD itself (Centre for Tax Policy and Administration; Global Revenue Statistics Database); no republisher is used.
 
 ## What was fetched
 
 | File | What | Query |
 |---|---|---|
-| `gr-comparative.csv` | `OECD.CTP.TPS:DSD_REV_COMP_GLOBAL@DF_RSGLOBAL` v2.1, "Global Revenue Statistics - Comparative tax revenues", SDMX-CSV with labels | key `.TAX_REV.S13._T+T_1000+T_2000+T_3000+T_4000+T_5000+T_6000..PT_B1GQ.A`: all areas; measure tax revenue; sector general government (S13); total tax revenue and headings 1000, 2000, 3000, 4000, 5000, 6000; all country-specific categories (only "Total" occurs); unit percentage of GDP; annual. 27,866 observations |
+| `gr-comparative.csv` | `OECD.CTP.TPS:DSD_REV_COMP_GLOBAL@DF_RSGLOBAL` v2.1, "Global Revenue Statistics - Comparative tax revenues", SDMX-CSV with labels | key `.TAX_REV.S13._T+T_1000+T_2000+T_3000+T_4000+T_5000+T_6000..PT_B1GQ.A`: all areas; measure tax revenue; sector general government (S13); total tax revenue and headings 1000, 2000, 3000, 4000, 5000, 6000; all country-specific categories (only "Total" occurs); unit percentage of GDP; annual. 32,645 observations on 2026-12-26; OECD added 1965 to 1989 and most 2025 figures, and averages of its federal and unitary members, which the build leaves out, since 2026-12-05 |
 | `gr-structure.xml` | the same dataflow, structure with codelists (`references=all`) | |
 | `oecd-terms-conditions.html` | OECD Terms & Conditions page, read in a browser on 2026-12-05 | https://www.oecd.org/en/about/terms-conditions.html (a scripted request gets HTTP 403 from a Cloudflare challenge, so the page was saved from a headless-browser session) |
 

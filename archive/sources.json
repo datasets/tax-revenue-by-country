@@ -1,19 +1,19 @@
 {
-  "retrieved": "2026-12-05",
+  "retrieved": "2026-12-26",
   "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
   "key": ".TAX_REV.S13._T+T_1000+T_2000+T_3000+T_4000+T_5000+T_6000..PT_B1GQ.A",
   "files": [
     {
       "name": "gr-comparative.csv",
       "url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_GLOBAL@DF_RSGLOBAL/.TAX_REV.S13._T+T_1000+T_2000+T_3000+T_4000+T_5000+T_6000..PT_B1GQ.A?dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
-      "bytes": 9070994,
-      "sha256": "3a4c33b86a7eaeb398357211f71fb2a583fc040bdfa766cfcb73db1c321673cc"
+      "bytes": 10647236,
+      "sha256": "d7ac66ff09fdc4d4dbbfcb1622bb9723b301785e89cbdc7f6b417db77be56930"
     },
     {
       "name": "gr-structure.xml",
       "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.CTP.TPS/DSD_REV_COMP_GLOBAL@DF_RSGLOBAL/latest?references=all",
-      "bytes": 3872971,
-      "sha256": "2152a7d3fd615a87fd01501f9aece9eb616aab4f93b08ce0236cf222fac8b80e"
+      "bytes": 3873167,
+      "sha256": "01358434ac643355b8dadfb98476342e0889d6df1fb68932b5e9fcc8b32423bf"
     }
   ]
 }
