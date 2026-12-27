@@ -422,7 +422,7 @@
     },
     {
       "name": "lowest-tax-countries",
-      "title": "Somalia collects just 3% of GDP in tax, the least of any country",
+      "title": "Somalia collects just 3% of GDP in tax, the least of the 143 countries covered",
       "description": "Countries whose tax revenue is 12% of GDP or less in their latest year (2024 or 2025). France, the highest, collects 44%.",
       "resourceName": "latest",
       "specType": "plot",

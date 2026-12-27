@@ -2,11 +2,11 @@ France's government collects 44% of GDP in tax; Somalia's collects 3%. Total tax
 
 ## What stands out
 
-- **Tax take runs from about 3% to 44% of GDP.** In their latest year the middle country collects about 22%. France is highest at 44%, just above Denmark and Austria, with Italy at 43%; Somalia is lowest at 3%. Eight countries collect 40% or more and 35 collect under 15%.
+- **Tax take runs from about 3% to 44% of GDP** in the 143 countries covered. In their latest year the middle country collects about 22%. France is highest at 44%, just above Denmark and Austria, with Italy at 43%; Somalia is lowest at 3%. Eight countries collect 40% or more and 35 collect under 15%.
 - **The OECD average has crept up, not surged.** It went from 25% of GDP in 1965 to 31% in 1990 and 34% in 2025. Latin America and the Caribbean went from 15% in 1990 to 22% in 2024.
-- **The gap is social security.** In 2024 the OECD average took 9.0% of GDP in social security contributions; Africa's average took 1.4%. Income taxes were 12.3% against 6.3%, and taxes on goods and services 10.3% against 8.0%.
+- **Social security is the biggest part of the gap, then income tax.** In 2024 the OECD average took 9.0% of GDP in social security contributions; Africa's average took 1.4%. Income taxes were 12.3% against 6.3%, and taxes on goods and services 10.3% against 8.0%.
 - **The same total can be built differently.** Denmark takes 30% of GDP in income taxes and almost nothing (0.1%) in social security contributions; France takes 12% and 15%.
-- **Africa leans on taxes on goods and services.** There, taxes on goods and services (VAT, excises, customs) make up about half of tax revenue, against about a third in the OECD.
+- **Africa leans on taxes on goods and services.** There, taxes on goods and services (VAT, excises, customs) make up about half of tax revenue, against about 30% in the OECD.
 
 ## Data
 
@@ -32,7 +32,7 @@ The six headings add up to `total_tax` except where a heading is blank and in th
 ## Caveats
 
 - **Blank is not zero.** A blank means the value is unavailable (OECD gives no observation, or lists it empty); 0 means OECD reports zero or a value that rounds to zero. Where a heading is blank the headings do not add up to the total for that row.
-- **Not every country.** 143 countries are covered, not all of them; India, for example, is not in the data. Coverage grows over time: 24 countries have a 1965 total, 56 a 1990 one and 142 a 2024 one.
+- **Not every country.** 143 countries are covered, not all of them; India, Saudi Arabia, Kuwait and the United Arab Emirates, for example, are not in the data. Coverage grows over time: 24 countries have a 1965 total, 56 a 1990 one and 142 a 2024 one.
 - **Latest years differ.** Compare countries within one year (use `tax-revenue-by-country.csv`) when it matters. `latest.csv` mixes 2024 and 2025 (Venezuela 2013), and the 2025 figures are the newest and the most likely to be revised.
 - **General government only.** The figures include social security contributions and taxes collected by every level of government, but not non-tax revenue such as royalties or grants. Resource-rich countries can look low.
 - **OECD's headings do not always add up.** Nicaragua (13 years, up to 1.5 points in 2001) and Ireland (1996, 0.4) differ from their total by more than 0.15 points, as do the Africa, Asia and Pacific, and Latin America averages. Values are kept as OECD gives them.
